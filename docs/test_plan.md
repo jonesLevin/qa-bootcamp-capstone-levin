@@ -27,10 +27,7 @@ The following areas will not be included in the initial testing scope:
 
 The following assumptions will guide my testing:
 
-1. Partial product terms - Searching using part of a product name should return products containing the search term in their names.
-2. Search case sensitivity - Searches should be case insensitive,
-3. Search for non existent products - Searching for a nonexistent product should return no products rather than errors.
-4. Price range boundaries - Products whose prices are exactly equal to the minimum or maximum of the price range should be included.
+1. Price range boundaries - Products whose prices are exactly equal to the minimum or maximum of the price range should be included.
 
 ## Risks
 
@@ -51,6 +48,10 @@ The following assumptions will guide my testing:
 | TC02 | Filter products by category.| 1. Navigate to the url: Practice Software Testing - Toolshop - v5.0 2. Locate the by category section on the left and check the hammer box under handtools |	Only products that contain the term hammer on their names and related products are displayed | Brief | UI | No - Fails|
 | T03 | Filter by price	|  1. Navigate to the url: Practice Software Testing - Toolshop - v5.0 2. Locate the price filter on the left adjust the bar to be from 50-100 3. Observe what happens to the products | Products displayed should have their prices values lying from 50 to 100 | Brief | UI | No |
 | TCO4 | Search for products | 1. Send a GET request to /products/search?q=pliers. 2. Inspect the response body. 3. Verify the names of the returned products. | The API returns a 200 ok response status and every returned product has "pliers" in its name. | API Documentation | API | Yes |
+| TC05 | Partial search | 1. Navigate to the url: Practice Software Testing - Toolshop - v5.0 2. 2. Locate the search bar and enter the term "plie" 3. Click on the search button | Products displayed should have the partial term | Product owner's answers | UI | YES |
+| TC06 | Perform case search | 1. Navigate to the url: Practice Software Testing - Toolshop - v5.0 2. 2. Locate the search bar and enter the term "pLIErs" 3. Click on the search button | Search ignores case and displays products of pliers irregardless of the case | Product owner's answers | UI | YES |
+| TC07 | Search for non existent | 1. Navigate to the url: Practice Software Testing - Toolshop - v5.0 2. 2. Locate the search bar and enter the term "xyzDoesNotExist" 3. Click on the search button | Page displays the correct message on the screen | Product owner's answers | UI | YES |
+
 
 ## Test data and environment
 
