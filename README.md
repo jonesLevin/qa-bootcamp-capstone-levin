@@ -69,3 +69,18 @@ Run these steps in order from a terminal.
 
 - `npm run check`: checks your `.env` and that you can reach the Toolshop API.
 - `npm test`: runs the Playwright tests in `tests/`.
+
+## How to run the tests
+
+- Clone the repo into a new folder
+- Follow install and setup instructions in the README.md
+- - Run the command npx playwright test in terminal
+ 
+## What the suit covers 
+
+- Suit covers both API and UI tests for search, sort and filtering functionalities.
+- It does not cover signing in tests and account associated functionalities, cart and checkout
+
+## Known defects
+
+- Performing sort Price (High - Low) and viceversa and then searching for a product fails and is marked as an fail in the tests
