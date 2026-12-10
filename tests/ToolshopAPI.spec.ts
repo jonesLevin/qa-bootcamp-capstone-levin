@@ -23,10 +23,10 @@ test('TC04', async ({ request }) => {
     // Collect any product names that don't contain the search term
     const badNames = [];
     for (let i = 0; i < products.length; i++) {
-    const name = products[i].name.toLowerCase();
-    if (!name.includes(SEARCH_TERM)) {
-        badNames.push(products[i].name);
-    }
+        const name = products[i].name.toLowerCase();
+        if (!name.includes(SEARCH_TERM)) {
+            badNames.push(products[i].name);
+        }
     }
 
     // The list of bad names should be empty
